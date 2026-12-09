@@ -121,13 +121,13 @@ through Machine Learning,” *Nature Communications*. Vol. 14 (1), pp. 5765. [Li
 
 ### Conference Papers
 
-1. Swope, J.\*, Feng, Y., and Liu, C., 2026, “Scientific Machine Learning-Based Surrogate Modeling of Aerosol Deposition for Advancing Personalized Inhaler Design,” submitted to the 2026 ASME’s International Mechanical Engineering Congress & Exposition (IMECE). (Accepted for Publication)
+1. Swope, J.\*, Feng, Y., and Liu, C., 2026, “Scientific Machine Learning-Based Surrogate Modeling of Aerosol Deposition for Advancing Personalized Inhaler Design,” *Proceedings of the 2026 ASME’s International Mechanical Engineering Congress & Exposition (IMECE)*. (In Press)
 
-1. Soto Ballester, E.\*, Feng, Y., and Liu, C., 2026, “Data-Efficient Adaptive Reduced Order Modeling for Particle Fluid Dynamics Model in Accelerating Personalized Inhaler Design,” Proceedings of the 2026 ASME International Design Engineering Technical Conferences & Computers and Information in Engineering Conference. (Accepted for Publication)
+1. Soto Ballester, E.\*, Feng, Y., and Liu, C., 2026, “Data-Efficient Adaptive Reduced Order Modeling for Particle Fluid Dynamics Model in Accelerating Personalized Inhaler Design,” *Proceedings of the 2026 ASME International Design Engineering Technical Conferences & Computers and Information in Engineering Conference (IDETC-CIE)*. V02BT02A041. ASME. [Link](https://doi.org/10.1115/DETC2026-194479)
 
-1. Zhang, Z.\*, Feng, Y., and Liu, C., 2026, “Loop-wise Structural Footwear Design and Optimization Using FEA-informed Machine Learning and Additive Manufacturing for Adaptive Pressure Distribution with Improved Comfort,” Proceedings of the 2026 North American Manufacturing Research Conference (NAMRC) 54. (Accepted for Publication)
+1. Zhang, Z.\*, Feng, Y., and Liu, C., 2026, “Loop-wise Structural Footwear Design and Optimization Using FEA-informed Machine Learning and Additive Manufacturing for Adaptive Pressure Distribution with Improved Comfort,” *Manufacturing Letters*. Vol. 49, pp. 1398-1410. [Link](https://doi.org/10.1016/j.mfglet.2026.08.046)
 
-1. Yi, H., Patil, A., Feng, Y., Oskolkova A.\*, and Liu, C., 2026, “Assessment of Children Exposure to Airborne Virus-Laden Aerosols in a Virtual Classroom Using Computational Fluid Particle Dynamics,” Proceedings of the 2026 ASME Fluids Engineering Division Summer Meeting (FEDSM). (Accepted for Publication)
+1. Yi, H., Patil, A., Feng, Y., Oskolkova A.\*, and Liu, C., 2026, “Assessment of Children Exposure to Airborne Virus-Laden Aerosols in a Virtual Classroom Using Computational Fluid Particle Dynamics,” *Proceedings of the 2026 ASME Fluids Engineering Division Summer Meeting (FEDSM)*. V001T04A009. ASME. [Link](https://doi.org/10.1115/FEDSM2026-184348)
 
 1. Soto Ballester, E.\*, Feng, Y., and Liu, C., 2026, ``Toward Rapid Assessment for Personalized Inhaler Design via Machine Learning-based Reduced Ordered Modeling (ROM)," *Proceedings of the 2026 ASME Design of Medical Devices Conference (DMD)*. V001T02A002. ASME. [Link](https://doi.org/10.1115/DMD2026-1011)
 
