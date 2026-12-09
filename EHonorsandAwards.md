@@ -7,6 +7,7 @@ main_nav: true
 
 ### Selected Awards, Honors and Recognitions
 
+* Distinguished Early Career Faculty Award, Oklahoma State University, 2026
 * Senior Member, Institute of Electrical and Electronics Engineers (IEEE), 2026
 * IISE Transactions Reviewer of the Year Award, 2026 <!-- * IEM Excellent Faculty Researcher Award, OSU IEM, 2025 -->
 * Young Engineer Award, Computers & Information in Engineering (CIE) Division, ASME, 2024
@@ -58,6 +59,7 @@ main_nav: true
 
 ### Undergraduate Students’ Honors and Awards 
 
+* Dayton McCall: 2026-2027 OSU CEAT Undergraduate Research Scholarship
 * Dayton McCall: 2025-2026 OSU CEAT Undergraduate Research Scholarship
 * Ethan Patrick O'Connor: Grand Prize at the 2025 Research Day at the Capitol, Oklahoma NSF EPSCoR and Oklahoma State Regents for Higher Education, 2025
 * Ethan Patrick O'Connor: IEM Undergraduate Student Leadership Award, OSU IEM, 2025
@@ -77,6 +79,7 @@ main_nav: true
 
 ### Selected Professional Activities
 
+* Associate Editor, IEEE Transactions on Automation Science and Engineering, 2027-present. 
 * Guest Editor, IISE Transactions, 2025-present. [Call for Papers](https://think.taylorandfrancis.com/special_issues/digital-twin-for-the-advancement-of-design-and-manufacturing/)
 * Associate Editor, Journal of Intelligent Manufacturing, 2022-present. 
 * Executive Guest Editor, Journal of Manufacturing Systems, 2023-2025. [Special Issue Editorial](https://doi.org/10.1016/j.jmsy.2025.07.007). <!-- [Call for Papers](https://www.sciencedirect.com/journal/journal-of-manufacturing-systems/about/call-for-papers#advances-in-design-and-quality-improvement-for-cyber-manufacturing) -->
