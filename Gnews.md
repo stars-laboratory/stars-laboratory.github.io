@@ -12,7 +12,7 @@ main_nav: true
 #### Fall
 
 * September 2026: Our collaborative research paper “Generative Modeling Enabled Design De-identification for Enhanced Intellectual Property Protection in Metal-based Additive Manufacturing”, with Dr. Wenmeng Tian’s lab in the School of Industrial Engineering and Management at OSU, has been accepted by the ASME Journal of Computing and Information Science in Engineering (JCISE). 
-* August 2026: Graduate student Enrique Soto Ballester presented his research paper in the 2026 ASME International Design Engineering Technical Conferences & Computers and Information in Engineering Conference (IDETC/CIE2025), in Houston, TX. His research paper has also been accepted for publication in the conference proceedings. Congratulations!
+* August 2026: Graduate student Enrique Soto Ballester presented his research paper in the 2026 ASME International Design Engineering Technical Conferences & Computers and Information in Engineering Conference (IDETC/CIE2026), in Houston, TX. His research paper has also been accepted for publication in the conference proceedings. Congratulations!
 * August 2026: Jules Thibault joined our group as a new M.S. thesis student. Welcome!  
 * August 2026: Dr. Liu has been elevated to the grade of IEEE Senior Member.
 
