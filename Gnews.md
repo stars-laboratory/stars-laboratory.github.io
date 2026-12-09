@@ -11,6 +11,17 @@ main_nav: true
 
 #### Fall
 
+* December 2026: Dr. Liu received the 2026 Distinguished Early-Career Faculty Award at Oklahoma State University. This award recognizes faculty who were awarded tenure within the past three years and have demonstrated a strong potential for continued contributions to the university and to their profession in the areas of instruction, research and creative activity, and/or extension/outreach.
+* December 2026: Graduate students Jonas Swope and Enrique Soto Ballester, as well as Undergraduate Research Dayton McCall, presented their research papers in the 2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM2026), in Dallas, TX. Their papers have also been accepted for publication in the conference proceedings. Congratulations! 
+* November 2026: Dr. Liu has been appointed to serve as an Associate Editor IEEE Transactions on Automation Science and Engineering. 
+* November 2026: Graduate student Jonas Swope presented his research paper in the 2026 ASME International Mechanical Engineering Congress & Exposition (IMECE2026), in Vancouver, BC, Canada. His research paper has also been accepted for publication in the conference proceedings. He also presented his research poster at the NSF-sponsored student poster session in this conference and received the NSF student travel award. Congratulations!
+* November 2026: Graduate student Enrique Soto Ballester is selected as one of the Fall 2026 Honorary Graduate Commencement Marshals by the OSU Graduate College. This recognition is the highest honor bestowed on doctoral and master’s degree graduates at OSU during each commencement ceremony. Congratulations! 
+* October 2026: Graduate student Jonas Swope successfully passed his MS thesis proposal defense. Congratulations! 
+* October 2026: MS thesis student Enrique Soto Ballester successfully defended his MS thesis and will graduate in December. He will join SLB as a quality engineer. Congratulations! 
+* October/November 2026: IJAMT survey paper
+* October 2026: PhD student Anastasiia Oskolkova successfully passed her Ph.D. dissertation proposal defense. Congratulations! 
+* October 2026: Undergraduate researcher Dayton McCall received OSU CEAT Undergraduate Research 2026-2027 Scholarship. Congratulations! 
+* September 2026: Dr. Liu is co-organizing a symposium for the ASME 2027 Manufacturing Science and Engineering Conference (MSEC). The topic of this symposium is “Spatial Intelligence for Next-Generation Manufacturing Systems”, and the call for papers can be found from the conference website. 
 * September 2026: Our collaborative research paper “Generative Modeling Enabled Design De-identification for Enhanced Intellectual Property Protection in Metal-based Additive Manufacturing”, with Dr. Wenmeng Tian’s lab in the School of Industrial Engineering and Management at OSU, has been accepted by the ASME Journal of Computing and Information Science in Engineering (JCISE). 
 * August 2026: Graduate student Enrique Soto Ballester presented his research paper in the 2026 ASME International Design Engineering Technical Conferences & Computers and Information in Engineering Conference (IDETC/CIE2026), in Houston, TX. His research paper has also been accepted for publication in the conference proceedings. Congratulations!
 * August 2026: Jules Thibault joined our group as a new M.S. thesis student. Welcome!  
