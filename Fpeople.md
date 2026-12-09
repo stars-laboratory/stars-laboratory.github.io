@@ -182,13 +182,15 @@ main_nav: true
 &nbsp;
 
 ![Enrique]({{ site.baseurl }}/assets/Enrique.jpg){:.profile}
-#### **Enrique Soto Ballester, M.S. Thesis student**
+#### **Enrique Soto Ballester, M.S. with Thesis** (Graduated in Fall 2026)
+
+* After Graduation: Quality Engineer at SLB. 
 
 * B.S., Industrial and Systems Engineering, Thomas Jefferson University, Philadelphia, PA
 
 * E-mail: esotoba@okstate.edu
 
-* Thesis Topic: Data Science-empowered Design and Optimization for Medical Devices 
+* Thesis Title: Data-efficient Machine Learning for Adaptive Reduced-order Modeling in Advancing Inhaler Design Assessment 
 
 * LinkedIn Page: [Link](https://www.linkedin.com/in/enrique-soto-ballester-1a0436293)
 
